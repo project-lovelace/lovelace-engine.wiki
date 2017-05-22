@@ -19,9 +19,9 @@ Sources:
 
 ## How to Install New Libraries
 1. Make sure you're virtual environment is set up: `make prepare-venv`
-2. Make sure you're using the virtual environment: `source env/bin/activate`
-3. Install the new library using pip: `env/bin/pip install <library-name>`
-4. Update the requirements.txt file in our repository with the new library: `env/bin/pip freeze > requirements.txt`
+2. Install the new library using pip: `env/bin/pip install <library-name>`. If you've activated the virtual environment using `source env/bin/activate`, you can shorten `env/bin/pip` to just `pip`.
+3. Update the requirements.txt file in our repository with the new library: `make update-requirements`
+4. After you've pushed your changes to requirements.txt, other developers will also have the library when setting up their environment.
 
 Sources:
 * https://blog.dbrgn.ch/2012/9/18/virtualenv-quickstart/
