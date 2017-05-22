@@ -1,7 +1,7 @@
 Welcome to the lovelace-engine wiki!
 
 ## How to Set Up Your Engine Development Environment
-1. Install python3 and pip if you don't already have them:
+1. Install Python 3.6 and pip if you don't already have them:
     * Ubuntu/Debian: `sudo apt-get install python-pip`
     * Arch Linux: `sudo pacman -S python-pip`
     * See https://packaging.python.org/install_requirements_linux/ for other Linux distributions
