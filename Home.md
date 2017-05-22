@@ -11,7 +11,7 @@ Welcome to the lovelace-engine wiki!
 5. Create a soft link to the problem files: `ln -s /path/to/lovelace-problems/problems ./problems`
 6. Create a soft link to the tutorial files: `ln -s /path/to/lovelace-problems/tutorials ./tutorials`
 
-7. That's it! Just make sure to execute `source env/bin/activate` whenever you need to use the virtual environment.
+7. That's it! Just make sure to execute `source env/bin/activate` whenever you need to explicitly use the virtual environment.
 
 Sources:
 * https://blog.dbrgn.ch/2012/9/18/virtualenv-quickstart/
