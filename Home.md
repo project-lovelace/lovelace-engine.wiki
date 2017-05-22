@@ -1,0 +1,28 @@
+Welcome to the lovelace-engine wiki!
+
+## How to Set Up Your Engine Development Environment
+1. Install python3 and pip if you don't already have them:
+    * Ubuntu/Debian: `sudo apt-get install python-pip`
+    * Arch Linux: `sudo pacman -S python-pip`
+    * See https://packaging.python.org/install_requirements_linux/ for other Linux distributions
+2. Install virtualenv if you don't already have it: `sudo pip install virtualenv`
+3. Go to the root of the lovelace-engine repo: `cd /path/to/lovelace-engine`
+4. Create the virtual environment: `make prepare-venv`
+5. Create a soft link to the problem files: `ln -s /path/to/lovelace-problems/problems ./problems`
+6. Create a soft link to the tutorial files: `ln -s /path/to/lovelace-problems/tutorials ./tutorials`
+
+7. That's it! Just make sure to execute `source env/bin/activate` whenever you need to use the virtual environment.
+
+Sources:
+* https://blog.dbrgn.ch/2012/9/18/virtualenv-quickstart/
+* https://www.dabapps.com/blog/introduction-to-pip-and-virtualenv-python/
+
+## How to Install New Libraries
+1. Make sure you're virtual environment is set up: `make prepare-venv`
+2. Make sure you're using the virtual environment: `source env/bin/activate`
+3. Install the new library using pip: `pip install <library-name>`
+4. Update the requirements.txt file in our repository with the new library: `pip freeze > requirements.txt`
+
+Sources:
+* https://blog.dbrgn.ch/2012/9/18/virtualenv-quickstart/
+* https://www.dabapps.com/blog/introduction-to-pip-and-virtualenv-python/
