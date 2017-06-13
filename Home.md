@@ -23,6 +23,9 @@ Sources:
 3. Update the requirements.txt file in our repository with the new library: `make update-requirements`
 4. After you've pushed your changes to requirements.txt, other developers will also have the library when setting up their environment.
 
-Sources:
-* https://blog.dbrgn.ch/2012/9/18/virtualenv-quickstart/
-* https://www.dabapps.com/blog/introduction-to-pip-and-virtualenv-python/
+## How to Install the Engine on FreeBSD
+1. Download the Engine repo: `cd ~ ; git clone https://github.com/project-lovelace/lovelace-engine.git`
+2. Set up the virtual environment: `cd ~/lovelace-engine ; make prepare-venv`
+3. Test that the Engine works: `make start-engine`
+4. Set up the Engine as a service:
+    a. 
