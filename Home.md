@@ -22,12 +22,3 @@ Sources:
 2. Install the new library using pip: `env/bin/pip install <library-name>`. If you've activated the virtual environment using `source env/bin/activate`, you can shorten `env/bin/pip` to just `pip`.
 3. Update the requirements.txt file in our repository with the new library: `make update-requirements`
 4. After you've pushed your changes to requirements.txt, other developers will also have the library when setting up their environment.
-
-## How to Install the Engine on FreeBSD
-1. Download the Engine repo: `cd ~ ; git clone https://github.com/project-lovelace/lovelace-engine.git`
-2. Set up the virtual environment: `cd ~/lovelace-engine ; make prepare-venv`
-3. Test that the Engine works: `make start-engine`
-4. Set up the Engine as a service:
-    - create the service configuration file by copy-pasting [this gist](https://gist.github.com/basimr/b0fd511303231e4dbf4233c18047f061): `sudo vim /usr/local/etc/rc.d/engine`
-    - set the appropriate permissions: `sudo chmod 555 /usr/local/etc/rc.d/engine`
-    - enable the service: `sudo sysrc engine_enable="yes"`
