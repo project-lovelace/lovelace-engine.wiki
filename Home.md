@@ -28,6 +28,6 @@ Sources:
 2. Set up the virtual environment: `cd ~/lovelace-engine ; make prepare-venv`
 3. Test that the Engine works: `make start-engine`
 4. Set up the Engine as a service:
-    a. create the service configuration file WITH THIS LINK: `vim /usr/local/etc/rc.d/engine`
-    b. set the appropriate permissions: `sudo chmod 555 /usr/local/etc/rc.d/engine`
-    c. enable the service: `sudo sysrc engine_enable="yes"`
+    - create the service configuration file by copy-pasting [this gist](https://gist.github.com/basimr/b0fd511303231e4dbf4233c18047f061): `sudo vim /usr/local/etc/rc.d/engine`
+    - set the appropriate permissions: `sudo chmod 555 /usr/local/etc/rc.d/engine`
+    - enable the service: `sudo sysrc engine_enable="yes"`
