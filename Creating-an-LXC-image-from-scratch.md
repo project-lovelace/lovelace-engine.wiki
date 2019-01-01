@@ -28,3 +28,8 @@ Instructions assume you're on Ubuntu 18.10.
 * `julia --version`
 * `python3 -c 'import numpy'`
 * `ping google.com`
+
+Addendum:
+Install Python and Miniconda from https://conda.io/miniconda.html
+
+TODO: Figure out how to get a Python installation that is dynamically linked to libpython so PyJulia works without having to use python-jl.
