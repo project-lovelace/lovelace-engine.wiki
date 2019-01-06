@@ -6,7 +6,7 @@ Instructions assume you're on Ubuntu 18.10. We currently do this on the Discours
 * `pip install numpy scipy`
 * `pacman -S nodejs`
 * `pacman -S julia`
-* `julia -e "using Pkg; Pkg.add("PyCall");"
+* `julia -e "using Pkg; Pkg.add("PyCall");"`
 * `pip install julia`
 * Make sure that `python -c "import julia; julia.Julia()"` works.
 * `lxc publish tmp-container --alias lovelace-image`
